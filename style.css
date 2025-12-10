@@ -1,0 +1,437 @@
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background: #faf5f4;
+    color: #333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #9C2482;
+    padding: 15px 40px;
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+
+
+.phone {
+    background:#9C2482;
+    padding: 8px 15px;
+
+}
+
+.hero {
+    background: url(images/Rectangle\ 4.png);
+    height: 650px;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 450px;
+    color: #524848;
+
+}
+
+.hero-text h1 {
+    color: #9C2482;
+}
+
+.btn {
+    margin-top: 15px;
+    background: #9C2482;
+    border: none;
+    padding: 12px 30px;
+    color: white;
+    cursor: pointer;
+
+}
+
+.socials {
+    display: flex;
+    margin-top: 100px;
+    color: black;
+    font-size: 14px;
+    gap: 15px;
+}
+
+.about h2 {
+    color: #9C2482;
+}
+
+.about {
+    padding: 60px 40px;
+    background: #fff;
+    text-align: center;
+}
+
+.about-sec {
+    display: flex;
+    margin-top: 40px;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.about-img {
+    width: 500px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-text {
+    max-width: 400px;
+    text-align: left;
+}
+
+.btn2 {
+    margin-top: 20px;
+    background: #9C2482;
+    color: #fff;
+    border: none;
+    padding: 10px 28px;
+    cursor: pointer;
+
+}
+
+.We {
+    text-align: center;
+    padding: 60px 40px;
+    background-color: #fff;
+}
+
+.We-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #9C2482;
+    margin-bottom: 40px;
+}
+
+.We-icons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 40px;
+
+}
+
+
+.We-item img {
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.We-item h3 {
+    font-size: 18px;
+    color: #4d4d4d;
+    margin-bottom: 15px;
+}
+
+.services {
+    padding: 60px 40px;
+    background: #fff;
+    text-align: center;
+}
+
+.services h2 {
+    color: #9C2482;
+    margin-bottom: 40px;
+}
+
+.services-block {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    align-items: center;
+}
+
+.services-img img {
+    width: 513px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.services-info {
+    max-width: 350px;
+    text-align: left;
+}
+
+.services-info h3 {
+    color: #4d4d4d;
+}
+
+.btn3 {
+    background: #9C2482;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+
+.team {
+    padding: 60px 40px;
+    background: #faf5f4;
+    text-align: center;
+}
+
+.team h2 {
+    color: #9C2482;
+    margin-bottom: 30px;
+}
+
+.team-categories {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.team-categories div {
+    cursor: pointer;
+    padding: 5px 10px;
+    font-size: 15px;
+}
+
+
+.team-slider {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.team-card {
+    width: 230px;
+    text-align: center;
+}
+
+.team-card img {
+    width: 230px;
+    height: 230px;
+
+}
+
+.team-card h3 {
+    margin: 15px 0 5px;
+    color: #4d4d4d;
+}
+
+
+.promo {
+    padding: 60px 40px;
+    background: #fff;
+    text-align: center;
+}
+
+.promo h2 {
+    color: #9C2482;
+    margin-bottom: 40px;
+}
+
+.promo-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.promo-card {
+    width: 380px;
+    text-align: left;
+}
+
+.promo-card img {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.reviews {
+    padding: 70px 40px;
+    text-align: center;
+    background: #ffffff;
+}
+
+.reviews h2 {
+    color: #9C2482;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.reviews-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 20px;
+    
+}
+
+.reviews-wrap {
+    display: flex;
+    gap: 30px;
+}
+
+.review-card {
+    background: #fff;
+    padding: 25px;
+    width: 360px;
+    text-align: left;
+
+}
+
+.review-card h3 {
+    margin: 0 0 10px;
+    font-weight: bold;
+    color: #333;
+}
+
+.stars {
+    margin-left: 250px;
+    color: #9C2482;
+    margin-bottom: 10px;
+    font-size: 18px;
+
+}
+
+.review-card p {
+    font-size: 14px;
+
+}
+
+
+.discount {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 40px;
+    gap: 50px;
+    background: #faf5f4;
+}
+
+.discount-left img {
+    width: 520px;
+    height: auto;
+    object-fit: cover;
+}
+
+.discount-right {
+    max-width: 380px;
+}
+
+.discount-title {
+    color: #9C2482;
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1.3;
+    margin-bottom: 25px;
+
+}
+
+.discount-btn {
+    background: #9C2482;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+.contacts {
+    padding: 70px 40px;
+    background: #fff;
+}
+
+.contacts-title {
+    text-align: center;
+    color: #9C2482;
+    font-size: 32px;
+    margin-bottom: 50px;
+}
+
+.contacts-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.contacts-map {
+    width: 55%;
+    height: auto;
+    object-fit: cover;
+}
+
+.contacts-info {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-block h3 {
+    margin: 0 0 5px;
+    color: #9C2482;
+}
+
+.contact-block p {
+    margin: 0;
+    font-size: 15px;
+
+}
+
+.contact-socials {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.contact-socials img {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.contact-btn {
+    background: #9C2482;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 180px;
+    margin-top: 10px;
+}
+
+
+.logo2 {
+    margin-left: 40px;
+    margin-bottom: 45px;
+    color: #9C2482;
+    font-size: 28px;
+    font-weight: bold;
+}
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #9C2482;
+    padding: 15px 40px;
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
